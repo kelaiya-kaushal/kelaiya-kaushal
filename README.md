@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,100:203A43,200:2C5364&height=250&section=header&text=Kaushal%20Kelaiya&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full-Stack%20%26%20Mobile%20Developer&descAlignY=55&descSize=20" />
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=00F0FF&center=true&vCenter=true&width=650&lines=Computer+Engineering+Student+%F0%9F%8E%93;Full-Stack+Web+Developer+%F0%9F%92%BB;Mobile+App+Developer+%F0%9F%93%B1;Building+Real-World+Projects+%F0%9F%9A%80;Learning+%7C+Building+%7C+Improving;Future+Software+Engineer+%E2%9C%A8" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=00F0FF&center=true&vCenter=true&width=650&lines=Hi+I+Am+Kelaiya+Kaushal..+%F0%9F%8E%93;Full-Stack+Web+Developer+%F0%9F%92%BB;Mobile+App+Developer+%F0%9F%93%B1;Building+Real-World+Projects+%F0%9F%9A%80;Learning+%7C+Building+%7C+Improving;Future+Software+Engineer+%E2%9C%A8" />
 
 <br/>
 
