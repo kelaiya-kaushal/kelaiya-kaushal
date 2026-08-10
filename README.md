@@ -42,7 +42,7 @@ whoami:
 
   focus:
     - Full-Stack Development
-    - Mobile App Development
+    - Software Development
 
   currently_learning:
     - JavaScript
