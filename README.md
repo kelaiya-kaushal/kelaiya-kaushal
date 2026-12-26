@@ -1,6 +1,6 @@
 # Kaushal Kelaiya
 
-**Computer Engineering Student at Marwadi University**  
+**Computer Engineering Student**  
 Software Developer focused on full-stack web development, mobile applications, and AI-powered systems.
 
 <p align="left">
