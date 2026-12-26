@@ -21,7 +21,6 @@ Software Developer focused on full-stack web development, mobile applications, a
 
 I'm a B.Tech Computer Engineering student based in Rajkot, India. I enjoy turning ideas into reliable, well-structured software—from backend APIs and responsive web apps to cross-platform mobile tools and AI agent workflows.
 
-- **Currently studying:** B.Tech in Computer Engineering, Marwadi University
 - **Focus areas:** Full-Stack Development, AI & Automation, Mobile Engineering
 - **Open to:** Internships, open-source collaborations, and engineering projects
 
