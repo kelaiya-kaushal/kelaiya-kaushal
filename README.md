@@ -1,230 +1,84 @@
- <div align="center">
+# Kaushal Kelaiya
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:02030A,30:080B24,65:190044,100:001D40&text=KΛUSHAL&fontSize=76&fontColor=00D9FF&fontAlignY=38&desc=THE%20VOID%20ARCHITECT%20%2F%2F%20BEYOND%20THE%20ORDINARY&descSize=14&descAlignY=60&animation=fadeIn" />
+**Computer Engineering Student at Marwadi University**  
+Software Developer focused on full-stack web development, mobile applications, and AI-powered systems.
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=17&duration=2000&pause=600&color=00D9FF&center=true&vCenter=true&width=850&height=45&lines=%3E+ACCESSING+VOID+PROTOCOL...;%3E+NEURAL+NETWORK+INITIALIZED;%3E+ENGINEERING+THE+IMPOSSIBLE;%3E+AI+%7C+ROBOTICS+%7C+SOFTWARE;%3E+WELCOME+TO+MY+DIMENSION." />
-
-<br/>
-
-<img src="https://img.shields.io/badge/CLASSIFIED-ENGINEERING%20DIVISION-080018?style=for-the-badge&labelColor=000000&color=6500FF" />
-<img src="https://img.shields.io/badge/STATUS-EVOLVING-001824?style=for-the-badge&labelColor=000000&color=00D9FF" />
-
-<br/><br/>
-
-**『 REALITY IS JUST ANOTHER SYSTEM TO REWRITE. 』**
-
-</div>
-
----
-
-<div align="center">
-
-## ⟡ THE VOID INTERFACE ⟡
-
-`[ IDENTITY DETECTED ]` &nbsp; `KΛUSHAL KELAIYA`
-
-</div>
-
-```text
-╔══════════════════════════════════════════════════╗
-║                 VOID SYSTEM v7.77                ║
-╠══════════════════════════════════════════════════╣
-║                                                  ║
-║  USER       :: KAUSHAL KELAIYA                   ║
-║  CODENAME   :: KΛ                                ║
-║  CLASS      :: COMPUTER ENGINEERING              ║
-║  DIVISION   :: SOFTWARE / AI                     ║
-║  LOCATION   :: INDIA                             ║
-║                                                  ║
-║  CORE STATUS                                     ║
-║  [███████████████████████] LEARNING              ║
-║  [████████████████████████████] BUILDING         ║
-║  [████████████████████████████] EVOLVING         ║
-║                                                  ║
-╚══════════════════════════════════════════════════╝
-```
-
-### ⌬ OPERATOR PROFILE
-
-Computer Engineering student pursuing B.Tech at Marwadi University.
-
-I build software, experiment with emerging technologies and explore the intersection of artificial intelligence, automation and modern engineering.
-
-My goal isn't simply to write code.
-
-**My goal is to engineer intelligent experiences and systems that push beyond conventional limits.**
-
-- ⚡ Full-Stack & Software Development
-- 🧠 Artificial Intelligence & Intelligent Agents
-- 🌐 Web Technologies & Backend Engineering
-- 📱 Cross-Platform Mobile Development
-
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=13&pause=1300&color=B026FF&center=true&vCenter=true&width=600&lines=THINK+DIFFERENTLY.;BUILD+FEARLESSLY.;EVOLVE+ENDLESSLY." />
-
-</div>
+<p align="left">
+  <a href="https://github.com/kelaiya-kaushal">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://www.linkedin.com/in/kaushal-kelaiya/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:kelaiyakaushal99@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</p>
 
 ---
 
-## ⟡ 02 / NEURAL TECHNOLOGY MATRIX
+### About Me
 
-<div align="center">
+I'm a B.Tech Computer Engineering student based in Rajkot, India. I enjoy turning ideas into reliable, well-structured software—from backend APIs and responsive web apps to cross-platform mobile tools and AI agent workflows.
 
-### `LANGUAGE CORE`
-
-<img src="https://skillicons.dev/icons?i=c,java,python,php,js,dart&theme=dark" />
-
-### `FRONTEND DIMENSION`
-
-<img src="https://skillicons.dev/icons?i=html,css,bootstrap,tailwind,react&theme=dark" />
-
-### `BACKEND & DATABASE ENGINE`
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,spring&theme=dark" />
-
-### `MOBILE ENGINEERING`
-
-<img src="https://skillicons.dev/icons?i=flutter,androidstudio&theme=dark" />
-
-### `DEVELOPER ARSENAL`
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma&theme=dark" />
-
-</div>
+- **Currently studying:** B.Tech in Computer Engineering, Marwadi University
+- **Focus areas:** Full-Stack Development, AI & Automation, Mobile Engineering
+- **Open to:** Internships, open-source collaborations, and engineering projects
 
 ---
 
-## ⟡ 03 / ARTIFICIAL INTELLIGENCE DIVISION
+### Tech Stack
 
-<div align="center">
+| Category | Technologies |
+| :--- | :--- |
+| **Languages** | C, Java, Python, JavaScript, PHP, Dart |
+| **Frontend** | HTML5, CSS3, React, Tailwind CSS, Bootstrap |
+| **Backend & DB** | Node.js, Express, Spring, MySQL, MongoDB |
+| **Mobile** | Flutter, Android Studio |
+| **Tools** | Git, GitHub, VS Code, Postman, Figma |
 
-<img src="https://img.shields.io/badge/NEURAL%20NETWORKS-EXPLORING-080018?style=for-the-badge&logo=openai&logoColor=00D9FF" />
-
-<img src="https://img.shields.io/badge/ROBOTICS-EXPLORING-080018?style=for-the-badge&logo=robotframework&logoColor=B026FF" />
-
-<img src="https://img.shields.io/badge/AUTOMATION-EXPERIMENTING-080018?style=for-the-badge&logo=probot&logoColor=00D9FF" />
-
-</div>
-
-```python
-class VoidArchitect:
-
-    def __init__(self):
-        self.name = "Kaushal Kelaiya"
-        self.interests = [
-            "Artificial Intelligence",
-            "Robotics & Automation",
-            "Intelligent Agents",
-            "Software Engineering",
-            "Human-AI Interaction"
-        ]
-
-    def mission(self):
-        return "Build what doesn't exist yet."
-
-    def execute(self):
-        while True:
-            self.learn()
-            self.experiment()
-            self.build()
-            self.evolve()
-```
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=c,java,python,js,php,dart,react,tailwind,nodejs,express,mysql,mongodb,flutter,git,github,vscode,postman,figma&theme=dark&perline=9" alt="Tech Stack Icons" />
+</p>
 
 ---
 
-## ⟡ 04 / EXPERIMENTAL LABORATORY
+### Featured Projects
 
-**PROJECTS UNDER DEVELOPMENT**
+- **[AEGIS AI](#)** — *In Development*  
+  A desktop AI assistant concept built around natural conversation, voice interaction, and local system automation.  
+  `Python` `AI Agents` `Automation`
 
-<details>
-<summary> <b>◈ AEGIS AI — PERSONAL INTELLIGENCE SYSTEM</b></summary>
+- **[NEBULA](#)** — *Active*  
+  An offline-friendly programming knowledge library for organizing technical concepts, references, and code snippets.  
+  `Web Development` `JavaScript`
 
-A futuristic desktop AI assistant concept focused on natural conversation, intelligent assistance, voice interaction and desktop automation.
+- **[MYRA AI](#)** — *Concept*  
+  A conversational AI assistant designed with contextual memory and personalized workflow support.  
+  `Conversational AI` `Memory Systems`
 
-`AI ASSISTANT` `PYTHON` `AUTOMATION`
-
-</details>
-
-<details>
-<summary><b>◈ MYRA AI — CONVERSATIONAL INTELLIGENCE</b></summary>
-
-An AI companion concept focused on natural interactions, contextual conversations and persistent personalized memory.
-
-`CONVERSATIONAL AI` `MEMORY SYSTEMS`
-
-</details>
-
-<details>
-<summary><b>◈ NEBULA — OFFLINE KNOWLEDGE UNIVERSE</b></summary>
-
-A futuristic programming knowledge library designed to organize technical learning, programming concepts and code snippets.
-
-`KNOWLEDGE SYSTEM` `WEB DEVELOPMENT`
-
-</details>
-
-<details>
-<summary><b>◈ PERSONAL LIFE DASHBOARD</b></summary>
-
-A productivity system concept for managing personal tasks, goals and everyday activities.
-
-`PRODUCTIVITY` `FULL STACK`
-
-</details>
+- **[Personal Life Dashboard](#)** — *Building*  
+  A full-stack productivity workspace for tracking daily tasks, goals, and learning progress.  
+  `Full-Stack` `UI/UX`
 
 ---
 
-## ⟡ 05 / GITHUB INTELLIGENCE
+### GitHub Activity
 
-<div align="center">
+<p align="left">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=kelaiya-kaushal&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9" alt="GitHub Stats" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kelaiya-kaushal&layout=compact&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" alt="Top Languages" />
+</p>
 
-<img width="98%" src="https://github-readme-stats.vercel.app/api?username=kelaiya-kaushal&show_icons=true&hide_border=true&bg_color=03040A&title_color=00D9FF&icon_color=B026FF&text_color=D9D9F2&ring_color=9D00FF" />
-
-<br/>
-
-<img width="98%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kelaiya-kaushal&layout=compact&hide_border=true&bg_color=03040A&title_color=00D9FF&text_color=D9D9F2" />
-
-<br/>
-
-<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=kelaiya-kaushal&bg_color=03040A&color=00D9FF&line=9D00FF&point=FFFFFF&area=true&hide_border=true" />
-
-<br/>
-
-<img width="98%" src="https://github-profile-trophy.vercel.app/?username=kelaiya-kaushal&theme=matrix&no-frame=true&no-bg=true&margin-w=8" />
-
-</div>
+<p align="left">
+  <img width="98%" src="https://streak-stats.demolab.com/?user=kelaiya-kaushal&theme=github-dark-blue&hide_border=true" alt="GitHub Streak" />
+</p>
 
 ---
 
-## ⟡ 06 / TRANSMISSION CHANNEL
+### Connect
 
-<div align="center">
+Feel free to reach out for collaboration, project discussions, or opportunities:
 
-**ESTABLISH CONNECTION WITH THE OPERATOR**
-
-<a href="https://github.com/kelaiya-kaushal">
-<img src="https://img.shields.io/badge/GITHUB-VOID%20NETWORK-080018?style=for-the-badge&logo=github&logoColor=00D9FF" />
-</a>
-
-<a href="https://www.linkedin.com/in/kaushal-kelaiya/">
-<img src="https://img.shields.io/badge/LINKEDIN-NEURAL%20NETWORK-080018?style=for-the-badge&logo=linkedin&logoColor=00D9FF" />
-</a>
-
-<a href="mailto:kelaiyakaushal99@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL-DIRECT%20TRANSMISSION-080018?style=for-the-badge&logo=gmail&logoColor=B026FF" />
-</a>
-
-<br/><br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=16&duration=2200&pause=800&color=B026FF&center=true&vCenter=true&width=650&lines=THE+VOID+NEVER+SLEEPS.;THE+MACHINE+NEVER+STOPS.;THE+ARCHITECT+NEVER+STOPS+BUILDING." />
-
-<br/>
-
-### `KΛUSHAL // BEYOND THE ORDINARY`
-
-**LEARN. BUILD. BREAK. REBUILD. DOMINATE.**
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=150&color=0:001D40,40:190044,75:080B24,100:02030A&section=footer" />
-
-</div>
+- **Email:** [kelaiyakaushal99@gmail.com](mailto:kelaiyakaushal99@gmail.com)
+- **LinkedIn:** [linkedin.com/in/kaushal-kelaiya](https://www.linkedin.com/in/kaushal-kelaiya/)
