@@ -42,26 +42,6 @@ I'm a B.Tech Computer Engineering student based in Rajkot, India. I enjoy turnin
 
 ---
 
-### Featured Projects
-
-- **[AEGIS AI](#)** — *In Development*  
-  A desktop AI assistant concept built around natural conversation, voice interaction, and local system automation.  
-  `Python` `AI Agents` `Automation`
-
-- **[NEBULA](#)** — *Active*  
-  An offline-friendly programming knowledge library for organizing technical concepts, references, and code snippets.  
-  `Web Development` `JavaScript`
-
-- **[MYRA AI](#)** — *Concept*  
-  A conversational AI assistant designed with contextual memory and personalized workflow support.  
-  `Conversational AI` `Memory Systems`
-
-- **[Personal Life Dashboard](#)** — *Building*  
-  A full-stack productivity workspace for tracking daily tasks, goals, and learning progress.  
-  `Full-Stack` `UI/UX`
-
----
-
 ### GitHub Activity
 
 <p align="left">
